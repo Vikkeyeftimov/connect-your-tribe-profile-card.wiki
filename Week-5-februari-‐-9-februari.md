@@ -1,10 +1,91 @@
-# Analyseren
-## code overzetten
-Ik begon met mijn code over te zetten, dus mijn-tribe-profile-card file naar connect-your-tribe-profile-card file 
+# Maandag 5-02
+##  Analyseren
 
-# Ontwerpen
-<img width="" src="">
-<img width="" src="">
-# Bouwen
-# Integreren
-# Testen 
+
+## Ontwerpen
+<img width="350" src="https://github.com/Vikkeyeftimov/connect-your-tribe-profile-card/assets/144008940/a6cdb58a-1a0f-4a65-871f-f2f387e9f307">
+<img width="350" src="https://github.com/Vikkeyeftimov/connect-your-tribe-profile-card/assets/144008940/ac729e25-4d1b-46be-96ea-e6331aeffc07">
+
+# Dinsdag 6-05
+## Bouwen
+### Html
+
+Ben begonnen met mijn html heb main gedeelte toegevoegd 
+````html
+<!-- START HOMESCREEN -->
+
+<section class="h1-first-slide">
+
+  <h1>Viktor Eftimov</h1>
+  <h2>profile card</h2>
+
+  <img src="prachtfoto.jpeg" alt="prachtige foto van Viktor Eftimov" width="250">
+  
+  <p>Hallo en welkom bij mijn vistiekaartje! Ik ben een jonge Frontend designer die veel repect en nieuwsgierigheid hebt voor het maken van website. wil je meer over mij weten klik dan op één van de knoppen die zou je dan meer over mij vertellen.
+  </p>  
+  <button class="hobbies-button">Hobbies</button>
+  <button class="Persoonlijk-button">Persoonlijk informatie</button>
+  <button class="favorieten-button">Mijn favorieten dingen</button>
+  <button class="skills-button">Skills</button>
+
+</section>
+
+<!-- END HOMESCREEN -->
+<!-- START FIRSTSLIDE -->
+
+<section class="h2-hobbies">
+
+  <h2>Hobbies</h2>
+  <button class="terug-button"><?xml version="1.0" ?><svg id="return-back-redo-arrow" style="enable-background:new 0 0 15.207 10.854;" version="1.1" viewBox="0 0 15.207 10.854" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M11.707,0h-4v1h4c1.378,0,2.5,1.122,2.5,2.5S13.085,6,11.707,6H1.914l3.146-3.146L4.354,2.146L0,6.5l4.354,4.354  l0.707-0.707L1.914,7h9.793c1.93,0,3.5-1.57,3.5-3.5S13.637,0,11.707,0z"/></svg>
+  Terug</button>
+  <ul>
+    <li>Voetbal</li>
+    <li>Gamen</li>
+    <li>Gymmen</li>
+    <li>Hardlopen</li>
+    <li>Feesten</li>
+    <li>Films kijken</li>
+  </ul>
+
+</section>
+
+<!-- END FIRSTSLIDE -->
+<!-- BEGIN SECONDSLIDE -->
+
+<section class="h2-persoonlijk">
+  <h2>Persoonlijk informatie</h2>
+  <button class="terug-button"><?xml version="1.0" ?><svg id="return-back-redo-arrow" style="enable-background:new 0 0 15.207 10.854;" version="1.1" viewBox="0 0 15.207 10.854" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M11.707,0h-4v1h4c1.378,0,2.5,1.122,2.5,2.5S13.085,6,11.707,6H1.914l3.146-3.146L4.354,2.146L0,6.5l4.354,4.354  l0.707-0.707L1.914,7h9.793c1.93,0,3.5-1.57,3.5-3.5S13.637,0,11.707,0z"/></svg>
+    Terug</button>
+  <ul>
+    <li>Geboorte: 12-01-2005</li>
+    <li>Lengte: 1.86m</li>
+    <li>Nickname: Vikkey</li>
+    <li>Telefoon_nummer: 0643479034</li>
+    <li>Email: Vikksaus@hotmail.com</li>
+    <li>Woonplek: Amstelveen</li>
+    <li>Opleiding: Havo</li>
+  </ul>
+</section>
+
+  <!-- END SECONDSLIDE -->
+  <!-- BEGIN  THIRDSLIDE -->
+
+  <section class="h2-skills">
+    <h2>Skills</h2>
+    <button class="terug-button"><?xml version="1.0" ?><svg id="return-back-redo-arrow" style="enable-background:new 0 0 15.207 10.854; fill:red;" version="1.1" viewBox="0 0 15.207 10.854" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M11.707,0h-4v1h4c1.378,0,2.5,1.122,2.5,2.5S13.085,6,11.707,6H1.914l3.146-3.146L4.354,2.146L0,6.5l4.354,4.354  l0.707-0.707L1.914,7h9.793c1.93,0,3.5-1.57,3.5-3.5S13.637,0,11.707,0z"/></svg>
+      Terug</button>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JAVASCRIPT</li>
+      <li>Schoonmaken🪣</li>
+      <li>luisteren naar andere</li>
+      <li>frisbeeen🥏</li>
+    </ul>
+  </section>
+
+<!-- END THIRDSLIDE -->
+````
+# Woensdag 7-02
+## testen
+Heb mijn website laten testen door Sanne en vond het goed maar had wel wat feedback gegeven. Feedback te bekijken klik op link (https://github.com/Vikkeyeftimov/connect-your-tribe-profile-card/issues/1)
