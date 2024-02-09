@@ -95,6 +95,11 @@ Ben ook begonnen met css van mijn profiel website.
 # Donderdag 8-02
 Heb mijn css bijna helemaal afgerond.
 
-Ben vandaag ook begonnen met javascript toe te voegen maar dat was allemaal niet gelukt. Dus ga morgen vragen stellen aan mensen hoe ik het kan verbeteren. maar hier zijn paar dingen die ik had uitgeprobeerd
-<img width="500" src="">
-<img width="500" src="">
+Ben vandaag ook begonnen met javascript toe te voegen maar dat was allemaal niet gelukt. Dus ga morgen vragen stellen aan mensen hoe ik het kan verbeteren. maar hier zijn paar dingen die ik had uitgeprobeerd:
+
+<img width="500" src="https://github.com/Vikkeyeftimov/connect-your-tribe-profile-card/assets/144008940/e3de92e5-f5b3-4421-96fa-824aad1ce535">
+<img width="500" src="
+https://github.com/Vikkeyeftimov/connect-your-tribe-profile-card/assets/144008940/0a8c12c1-d568-4ce0-a3b0-f3801bb6a5ad">
+<img width="500" src="https://github.com/Vikkeyeftimov/connect-your-tribe-profile-card/assets/144008940/ccf810fb-a3a6-4508-a808-07fa4b27ace5">
+
+En heb eind van de dag portflow 2.4.3 gedaan.
