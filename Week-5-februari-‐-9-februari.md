@@ -90,9 +90,11 @@ Ben begonnen met mijn html heb main gedeelte toegevoegd
 ## testen
 Heb mijn website laten testen door Sanne en vond het goed maar had wel wat feedback gegeven. Feedback te bekijken klik op link (https://github.com/Vikkeyeftimov/connect-your-tribe-profile-card/issues/1),
 
+## Bouwen
 Ben ook begonnen met css van mijn profiel website.
 
 # Donderdag 8-02
+##Bouwen
 Heb mijn css bijna helemaal afgerond.
 
 Ben vandaag ook begonnen met javascript toe te voegen maar dat was allemaal niet gelukt. Dus ga morgen vragen stellen aan mensen hoe ik het kan verbeteren. maar hier zijn paar dingen die ik had uitgeprobeerd:
