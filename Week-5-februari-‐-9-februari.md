@@ -105,3 +105,16 @@ https://github.com/Vikkeyeftimov/connect-your-tribe-profile-card/assets/14400894
 <img width="500" src="https://github.com/Vikkeyeftimov/connect-your-tribe-profile-card/assets/144008940/ccf810fb-a3a6-4508-a808-07fa4b27ace5">
 
 En heb eind van de dag portflow 2.4.3 gedaan.
+
+# Vrijdag 9-02
+
+Vandaag heb ik mijn website profile card gepresenteerd. Ik moest ook websites van andere bekijken en daar tips en tops op geven. 
+
+Toen we daar klaar mee waren ging ik door de klas heen lopen om mensen te vragen als ze issues bij mij konden inschieten en ik hetzelfde voor hun. Om de issues te bekijken die ik heb gekregen gaan naar mijn issues, en hier staat de links van mensen waarbij ik issues heb ingestuurd. 
+
+Patrick: (https://github.com/Patrickkhr/connect-your-tribe-profile-card/issues/6)
+
+Lemuel: (https://github.com/lemuelmgsn/connect-your-tribe-profile-card/issues/4) (https://github.com/lemuelmgsn/connect-your-tribe-profile-card/issues/3)
+
+Damian: (https://github.com/DamianR2004/connect-your-tribe-profile-card/issues/11)
+ 
